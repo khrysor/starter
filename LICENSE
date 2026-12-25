@@ -1,0 +1,58 @@
+<!--
+Type: Private / Proprietary License
+-->
+
+Proprietary License {{ company }}
+
+Copyright (c) {{ year }} {{ company }}. All rights reserved.
+
+This English version is the original and prevailing version. The Spanish
+translation below is provided for reference only.
+
+This software and its source code are the property of {{ company }}.
+No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, or sell this software or its source code, except with prior
+written authorization from the copyright holder.
+
+Employees and contractors of {{ company }}, its affiliates and subsidiaries
+are granted a non-exclusive, non-transferable, revocable license to reproduce,
+modify, prepare derivative works of, and use this software solely for
+{{ company }}'s internal purposes, including deployment on the company's
+infrastructure. All derivative works shall be the exclusive property of
+{{ company }}. This license terminates automatically upon the end of the
+relationship with {{ company }}, its affiliates or subsidiaries, and all
+copies must be deleted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----------------------------------------------------------------------------
+
+Spanish translation (for reference only; the English version prevails)
+
+Copyright (c) {{ year }} {{ company }}. Todos los derechos reservados.
+
+Este software y su código fuente son propiedad de {{ company }}.
+No se concede ningún permiso para usar, copiar, modificar, fusionar, publicar,
+distribuir, sublicenciar o vender este software ni su código fuente, salvo
+autorización previa y por escrito del titular de los derechos.
+
+Se concede a los empleados y contratistas de {{ company }}, sus filiales y
+subsidiarias, una licencia no exclusiva, no transferible y revocable para
+reproducir, modificar, preparar obras derivadas y usar este software únicamente
+con fines internos de {{ company }}, incluyendo su despliegue en infraestructura
+de la empresa. Todas las obras derivadas serán propiedad exclusiva de
+{{ company }}. Esta licencia termina automáticamente al finalizar la relación
+con {{ company }}, sus filiales o subsidiarias, debiendo eliminarse las copias.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA, INCLUIDAS LAS GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN
+DETERMINADO Y NO INFRACCIÓN. EN NINGÚN CASO LOS AUTORES O TITULARES DE LOS
+DERECHOS SERÁN RESPONSABLES DE RECLAMACIÓN, DAÑO O RESPONSABILIDAD ALGUNA,
+YA SEA EN UNA ACCIÓN CONTRACTUAL, EXTRACONTRACTUAL O DE OTRO TIPO, QUE SURJA DE,
+O EN CONEXIÓN CON, EL SOFTWARE O SU USO.
